@@ -1,0 +1,17 @@
+{
+  "name": "newhack",
+  "version": "1.0.0",
+  "description": "Gemini bridge server powered by Node.js and Puppeteer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "puppeteer": "^24.7.1"
+  }
+}
